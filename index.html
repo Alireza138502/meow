@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>ab va hava</title>
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>har esmi mikhay bede</h1>
+
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="shahr " />
+
+        <button onclick="searchWeather()">search</button>
+      </div>
+
+      <div id="weatherBox" class="weather-box">
+        <h2 id="cityName">na koja abad</h2>
+
+        <div class="temperature"><span id="temperature">--</span> °C</div>
+
+        <p id="description">vazeiat</p>
+
+        <div class="weather-info">
+          <div>
+            <span>rotobat</span>
+            <strong id="humidity">--</strong>
+          </div>
+
+          <div>
+            <span>baad</span>
+            <strong id="wind">--</strong>
+          </div>
+        </div>
+      </div>
+
+      <p id="error"></p>
+    </div>
+
+    <script src="assets/js/myscript.js"></script>
+  </body>
+</html>
